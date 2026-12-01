@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Personal AI Tools</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 720px;
+      margin: 48px auto;
+      padding: 0 20px;
+      line-height: 1.65;
+    }
+    h1 { margin-bottom: 0.4rem; }
+    nav { margin: 1.5rem 0; display: flex; gap: 1rem; flex-wrap: wrap; }
+    section { margin-top: 1.75rem; }
+    footer { margin-top: 3rem; font-size: 0.9rem; opacity: 0.75; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Personal AI Tools</h1>
+    <p>A private, personal-use CLI and local automation utility for connecting an individual owner's workspace to their authorized Google APIs (such as Gemini Notebook and Google Colab).</p>
+    <p lang="ja">個人開発者が自身の作業環境から Google API（Gemini Notebook や Google Colab 等）へ連携するために使用する個人専用の自動化ツールです。</p>
+  </header>
+
+  <nav aria-label="Legal and documentation">
+    <a href="/privacy.html">Privacy Policy / プライバシーポリシー</a>
+    <a href="/terms.html">Terms of Service / 利用規約</a>
+  </nav>
+
+  <main>
+    <section>
+      <h2>Overview</h2>
+      <ul>
+        <li><strong>Scope:</strong> Strictly for personal use by the owner on their own Google account.</li>
+        <li><strong>Operation:</strong> Runs locally via OAuth 2.0 user authorization; no public multi-tenant service or user registration is offered.</li>
+        <li><strong>Data Handling:</strong> Access tokens and fetched resources stay on the owner's local environment and are never shared with third parties.</li>
+      </ul>
+    </section>
+
+    <section lang="ja">
+      <h2>概要</h2>
+      <ul>
+        <li><strong>対象範囲:</strong> 開発者本人の個人 Google アカウントでのみ利用するローカルツールです。</li>
+        <li><strong>運用形態:</strong> 本人の OAuth 2.0 認可によってローカル環境から動作し、第三者向けの公開サービスやアカウント登録機能はありません。</li>
+        <li><strong>データの扱い:</strong> 認証トークンおよび取得データは本人の管理環境にのみ保存され、第三者への提供や広告・分析利用は行いません。</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Maintainer: <a href="https://github.com/yukitakah">github.com/yukitakah</a></p>
+  </footer>
+</body>
+</html>
